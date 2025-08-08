@@ -1,0 +1,9 @@
+POST http://192.168.1.8:8080/auth/register-user
+Content-Type: application/json
+
+{
+  "name": "Admin",
+  "email": "admin12@example.com",
+  "password": "admin123",
+  "role": "admin"
+}

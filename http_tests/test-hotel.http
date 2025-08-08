@@ -1,0 +1,57 @@
+### ✅ Register Admin Kedua
+POST http://192.168.114.60:8080/auth/register-user?role=admin
+Content-Type: application/json
+
+{
+  "name": "Admin",
+  "email": "admin2@gmail.com",
+  "password": "admin123"
+}
+
+
+### 🔐 Login Admin Kedua
+POST http://192.168.114.60:8080/auth/login
+Content-Type: application/json
+
+{
+  "email": "user2@example.com",
+  "password": "user12345"
+}
+
+
+### 🛏️ Tambah Room Baru (gunakan token dari login admin)
+PUT http://192.168.114.60:8080/rooms/{id}
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbjJAZXhhbXBsZS5jb20iLCJpYXQiOjE3NTA1OTQzNjYsImV4cCI6MTc1MDY4MDc2Nn0.pEc1MMK2fbzzwUv5bpkL08RVBuRQQUP91kW4g7wOdrQulApozqcgdM0NMURTVQFyfv9Nc80MK6lOXU6r5M9zzg
+
+
+{
+  "roomType": "suiteroom",
+  "roomPrice": 1000000,
+  "photo": "https://example.com/images/suite.jpg",
+  "booked": false
+}
+
+
+### 📚 Booking Room ID 1 (gunakan token user)
+### Booking Room Baru
+### Booking Kamar - Test Request
+
+POST http://192.168.114.60:8080/bookings
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyMkBleGFtcGxlLmNvbSIsImlhdCI6MTc1MDk0NzI5OCwiZXhwIjoxNzUxMDMzNjk4fQ.EWxfTK2_ujB0iVbNkCDe2NrJrug22-fB2LQyXyLyQFae8YGYvCLB5E4Tm4Lom9Xmu57UYpPtKOKoEZFclLT_Rw
+
+{
+  "guest_full_name": "Tarangga",
+  "guest_email": "john@example.com",
+  "check_in": "2025-07-01",
+  "check_out": "2025-07-03",
+  "room_id": 1,
+  "user_id": 19,
+  "adults": 2,
+  "children": 1,
+  "total_guest": 3
+}
+
+
+

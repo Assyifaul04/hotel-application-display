@@ -1,0 +1,7 @@
+POST http://192.168.114.60:8080/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin2@example.com",
+  "password": "admin123"
+}
